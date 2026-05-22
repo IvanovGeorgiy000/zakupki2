@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  frontend:
+    build: .
+    container_name: zakupki2-frontend
+    ports:
+      - "3001:80"
+    restart: unless-stopped
