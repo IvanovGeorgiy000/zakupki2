@@ -1,0 +1,21 @@
+node_modules
+dist
+dist-ssr
+.git
+.gitignore
+.idea
+.vscode
+.DS_Store
+
+# Build & dev artefacts
+*.log
+npm-debug.log*
+.npm
+
+# Local env
+.env
+.env.*
+
+# Docs / non-build files
+README.md
+openapi.json
